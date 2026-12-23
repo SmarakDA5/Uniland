@@ -1,0 +1,12 @@
+[package]
+name = "uniland-core"
+version = "1.0.0"
+edition = "2021"
+description = "Performance-sensitive activity engine, parser, waveform generator, and fuzzy search for Uniland."
+
+[lib]
+name = "uniland_core"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+jni = { version = "0.21.1", default-features = false }

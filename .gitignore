@@ -1,0 +1,39 @@
+# Gradle & project
+.gradle/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated APKs & bundles
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Signing keys & secrets (NEVER commit)
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+google-services.json
+secrets.properties
+.env
+
+# Rust build artifacts
+rust/target/
+**/target/
+core/rust/src/main/jniLibs/
+
+# NDK / CMake
+.cxx/
+.externalNativeBuild/
+
+# Captures & logs
+captures/
+*.log
+*.hprof
